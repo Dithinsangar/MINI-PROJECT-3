@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dithinsangar R | Digital Resume</title>
+  <link rel="stylesheet" href="./styles/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Readex+Pro:wght@160..700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+ 
+  <button class="theme-toggle" id="themesweaters" onclick="toggleTheme()">Dark Mode</button>
+
+  <!-- Hero Section -->
+  <header id="hero">
+    <section id="profile-hero">
+      <img class="profile-pic" src="./image/profile.jpg" alt="Profile Picture">
+      <div>
+        <h1 class="user-name">Dithinsangar R</h1>
+        <p class="bio">Full Stack Developer at <a href="https://www.tcs.com/">TCS</a> | <a href="https://www.webro.com/">Webro</a></p>
+        <p class="email">👉🏻 dithin8@gmail.com</p>
+      </div>
+    </section>
+  </header>
+
+  <!-- Social Links -->
+  <section class="source">
+    <div class="social-list">
+      <ul>
+        <li><a href="https://www.linkedin.com/in/dithinsangar-r-980544312/?originalSubdomain=in">LinkedIn</a></li>
+        <li><a href="https://github.com/Dithinsangar">GitHub</a></li>
+        <li><a href="https://www.instagram.com/call_me__dithin__?igsh=NWRvMG0wMW00MnRn">Instagram</a></li>
+      </ul>
+    </div>
+  </section>
+  <hr>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2> 💡Skills</h2>
+    <ul>
+      <li>✅HTML, CSS, JavaScript</li>
+      <li>✅React & Node.js ( Learning form GUVI )</li>
+      <li>✅Python & Django ( Learning form GUVI )</li>
+      <li>✅Database: MySQL, MongoDB ( Learning form GUVI )</li>
+
+    </ul>
+  </section>
+
+  <!-- Experience Section -->
+  <section class="experience">
+    <h2>💼Experience</h2>
+    <div class="exp-card">
+      <h3>Web Developer Intern</h3>
+      <p><strong>Webro</strong> (2026 - future)</p>
+      <p>Worked on frontend development, responsive design, and API integrations.</p>
+    </div>
+    <div class="exp-card">
+      <h3>Full Stack Developer Trainee</h3>
+      <p><strong>TCS</strong> (2026 - future)</p>
+      <p>Developed projects using React, Node.js, and MongoDB.</p>
+    </div>
+  </section>
+
+  <!-- Education Section -->
+  <section class="education">
+    <h2>🎓Education</h2>
+    <p><strong>B.E in Computer Science and Engineering </strong> – Adhiyamaan College of Engineering (2023 - 2027)</p>
+    <p>Relevant coursework: Web Development, Cybersecurity </p>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio">
+    <h2>📂Projects</h2>
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Digital Resume</h3>
+        <p>Interactive resume with light/dark theme.</p>
+      </div>
+      <div class="project-card">
+        <h3>E-commerce Website</h3>
+        <p>Full stack project using React & Node.js.</p>
+      </div>
+      <div class="project-card">
+        <h3>GYM Website</h3>
+        <p>Full stack project using HTML & CSS.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contact">
+    <h2>📩 Contact</h2>
+    <p>Let’s work together! Reach me at:</p>
+    <p><strong>Email:</strong> dithin8@gmail.com</p>
+    <p><strong>Phone:</strong> +91 98765-43210</p>
+  </section>
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Dithinsangar R | All Right Reserved.</p>
+  </footer>
+
+  <script>
+    function toggleTheme() {
+      document.body.classList.toggle("dark-theme");
+      let btn = document.querySelector(".theme-toggle");
+      if (document.body.classList.contains("dark-theme")) {
+        btn.textContent = "Light Mode";
+      } else {
+        btn.textContent = "Dark Mode";
+      }
+    }
+  </script>
+</body>
+
+</html>
